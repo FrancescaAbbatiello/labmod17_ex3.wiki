@@ -1,0 +1,75 @@
+**Modellazione wc **
+
+Inserisco l’immagine di riferimento e creo un piano e lo deformo selezionando i vertici per farlo coincidere con la planimetria sottostante.
+
+!https://github.com/FrancescaAbbatiello/labmod17_ex3/blob/master/img/tutorial/1.jpg!
+
+Uso il modificatore Shell per dare spessore al piano, con Inset creo il bordo verso l’interno e  stacco la superficie ottenuta con Detach per utilizzarla successivamente per la tavoletta.
+
+!https://github.com/FrancescaAbbatiello/labmod17_ex3/blob/master/img/tutorial/2.jpg!
+
+Con il modificatore Push applicato agli spigoli perimetrali ho gonfiato il bordo. Continuando a modellare con Edit Poly creo la parte sottostante e la scalo verso l’interno ed utilizzo Chamfer con valore 0 per smussare lo spigolo.
+
+!https://github.com/FrancescaAbbatiello/labmod17_ex3/blob/master/img/tutorial/3.jpg!
+
+!https://github.com/FrancescaAbbatiello/labmod17_ex3/blob/master/img/tutorial/4.jpg!
+
+Per creare la tavoletta sovrastante ho utilizzato la faccia iniziale staccata precedentemente ed ho estruso i bordi esterni per creare lo spessore.
+Per creare la parte sottostante ho estruso il bordo inferiore e ho usato un Chamfer per duplicare le linee perimetrali nel passaggio tra la tazza e la parte di sotto per rendere il passaggio poco morbido.
+
+!https://github.com/FrancescaAbbatiello/labmod17_ex3/blob/master/img/tutorial/5.jpg!
+
+Unisco gli spigoli della fascia intermedia con Connect e selezionando i vertici unisco i punti del nuovo spigolo con quelli superiori e inferiori della base. 
+
+!https://github.com/FrancescaAbbatiello/labmod17_ex3/blob/master/img/tutorial/6.jpg!
+
+
+Con Chamfer ho diviso in due lo spigolo creato al passaggio precedente e creo la forma rettangolare della rientranza che voglio ottenere.
+
+!https://github.com/FrancescaAbbatiello/labmod17_ex3/blob/master/img/tutorial/7.jpg!
+
+Estrudo la faccia del rettangolo verso l’interno e con Target Weld seleziono i vertici superiori e li saldo per creare una rientranza a forma di cuneo.
+
+!https://github.com/FrancescaAbbatiello/labmod17_ex3/blob/master/img/tutorial/8.jpg!
+
+Seleziono tutti gli spigoli della nicchia ottenuta e uso Chamfer per creare duplici linee e rendere il passaggio tra la nicchia e la parte esterna meno morbida.
+
+!https://github.com/FrancescaAbbatiello/labmod17_ex3/blob/master/img/tutorial/9.jpg!
+
+Lavoro con Edit Poly su uno dei due lati per modellare la forma applicando e utilizzando la simmetria ricreo nella parte retrostante le stesse rientranze.
+
+!https://github.com/FrancescaAbbatiello/labmod17_ex3/blob/master/img/tutorial/10.jpg!
+
+Infine applico il turbosmooth per ammorbidire la figura finale.
+
+!https://github.com/FrancescaAbbatiello/labmod17_ex3/blob/master/img/tutorial/11.jpg!
+
+**Modellazione Bidet**
+
+Parto dal wc creato precedentemente ed estrudo il bordo aperto interno verso il basso, poi lo chiudo unendo i punti con Cap.
+
+!https://github.com/FrancescaAbbatiello/labmod17_ex3/blob/master/img/tutorial/12.jpg!
+
+Elimino la superficie che deve creare la profondità del bidet.
+
+!https://github.com/FrancescaAbbatiello/labmod17_ex3/blob/master/img/tutorial/13.jpg!
+
+Estrudo il bordo interno del vaso verso il basso e chiudo la superficie, ho collegato nuovamente i punti con cut e ho modellato l’interno per prenderlo curvo con Move e Scale selezionando i vertici.
+
+!https://github.com/FrancescaAbbatiello/labmod17_ex3/blob/master/img/tutorial/14.jpg!
+
+Ho smussato gli spigoli che costituiscono la zona di passaggio tra l’interno e l’esterno del vaso con Chamfer.
+
+!https://github.com/FrancescaAbbatiello/labmod17_ex3/blob/master/img/tutorial/15.jpg!
+
+!https://github.com/FrancescaAbbatiello/labmod17_ex3/blob/master/img/tutorial/16.jpg!
+
+Per creare il foro del bidet seleziono il vertice centrale e utilizzo il Chamfer sul vertice aprendo e creando una suddivisione, ed estrudo all’interno la faccia creata.
+
+!https://github.com/FrancescaAbbatiello/labmod17_ex3/blob/master/img/tutorial/17.jpg!
+
+Perfeziono i bordi di un solo lato e utilizzo la Simmetry per rendere l’oggetto identico.
+
+!https://github.com/FrancescaAbbatiello/labmod17_ex3/blob/master/img/tutorial/18.jpg!
+
+!https://github.com/FrancescaAbbatiello/labmod17_ex3/blob/master/img/tutorial/19.jpg!
